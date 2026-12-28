@@ -1,7 +1,3 @@
-# CLAUDE.md
-
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
 ## Project Overview
 
 This is a Hi-C/Micro-C analysis pipeline studying differential chromatin interactions between Wolbachia-infected (wMel) and uninfected (DOX-treated) Drosophila melanogaster samples. The analysis focuses on:
